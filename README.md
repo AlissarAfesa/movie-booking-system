@@ -1,6 +1,6 @@
 # Simple User Management & Movie Booking System
 
-This project is a console-based Java application designed and implemented as part of the Object-Oriented Programming (OOP) practical lab course at Ebla Private University (2025-2026). 
+This project is a console-based Java application designed and implemented as part of the Object-Oriented Programming (OOP) learning journey.
 
 The application satisfies the initial "Simple User Management System" requirement (Phase 1) and implements the **Movie Booking System** option for the Phase 2 expansion.
 
