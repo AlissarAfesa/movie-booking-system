@@ -2,11 +2,9 @@
 
 This project is a console-based Java application designed and implemented as part of the Object-Oriented Programming (OOP) learning journey.
 
-The application satisfies the initial "Simple User Management System" requirement (Phase 1) and implements the **Movie Booking System** option for the Phase 2 expansion.
+The application went through the initial "Simple User Management System" requirement (Phase 1) and then upgraded into a **Movie Booking System** for the Phase 2 expansion.
 
 ---
-
-## Assignment Requirements Implemented
 
 ### 1. Simple User Management (Phase 1)
 - **Account Registration:** Users can sign up by providing their first name, last name, email, and password. The data is handled via the `register` method inside `AuthServices`.
@@ -14,23 +12,18 @@ The application satisfies the initial "Simple User Management System" requiremen
 - **Email Validation:** The system runs a strict formatting check ensuring the email contains the `@` symbol. If it fails, it prints `Invalid email` and safely blocks registration.
 - **Duplicate Prevention:** Before creating a user, the application loops through the dynamic database using `.equalsIgnoreCase()` to prevent registering duplicate email addresses.
 
-### 2. System Extension: Movie Booking (Phase 2)
+### 2. System Expansion: Movie Booking (Phase 2)
 - **OOP Inheritance:** Created a dedicated `Customer` class that extends the abstract `User` class to represent real-world users interactively browsing the platform.
 - **State Management:** Tracks individual ticket properties including custom `movieName`, `seatNumber`, and a rolling `bookingStatus` ("Pending...", "Confirmed", or "Cancelled").
 - **Dynamic Array Loading:** Manages users dynamically using an `ArrayList<User>` framework, supporting multiple accounts seamlessly while the program runs.
 
----
-
-## 💻 Technical Criteria & Best Practices Applied
-- **No Direct String Comparison:** In accordance with course evaluation rules, the project avoids primitive relational operators (`==` or `!=`) when dealing with text, relying purely on built-in methods like `.equals()`, `.split()`, and `.contains()`.
-- **Separation of Responsibilities:** Each component is completely modular and isolated within its own dedicated `.java` file inside the `useradministration` package.
 
 ---
 
 ##  OOP Concepts Demonstrated with Code Examples
 
 ### 1. Abstraction
-The core architecture uses an abstract base class (`public abstract class User`) to act as an un-instantiable structural blueprint for all user categories in the system.
+The core architecture uses an abstract base class (`public abstract class User`) to act as a structural blueprint for all user categories in the system.
 
 ### 2. Inheritance
 The system implements code reusability via the `extends` keyword. The `Customer` subclass inherits profile variables directly from the parent class wrapper:
