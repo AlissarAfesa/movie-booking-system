@@ -38,9 +38,9 @@ public class UserAdminstration {
                 authorize.Register(firstName, lastName, email, password, users);
 
             } else if (choice.equals("2")) {
-                System.out.print("Enter Email to login: ");
+                System.out.print("Enter Email : ");
                 String email = scanner.nextLine();
-                System.out.print("Enter Password to login: ");
+                System.out.print("Enter Password : ");
                 String password = scanner.nextLine();
 
                 User loggedUser = authorize.Login(email, password, users);
