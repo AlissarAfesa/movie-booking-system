@@ -2,7 +2,7 @@
 
 This project is a console-based Java application designed and implemented as part of the Object-Oriented Programming (OOP) learning journey.
 
-The application went through the initial "Simple User Management System" requirement (Phase 1) and then upgraded into a **Movie Booking System** for the Phase 2 expansion.
+The application went through the initial "Simple User Management System" requirement (Phase 1) and then upgraded into a **Movie Booking System** (Phase 2) expansion.
 
 ---
 
